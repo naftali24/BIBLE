@@ -1,0 +1,23 @@
+{
+  "name": "התנ״ך משוחח עם עצמו",
+  "short_name": "קשרים בתנ״ך",
+  "lang": "he",
+  "dir": "rtl",
+  "id": "./bible-connections.html",
+  "start_url": "./bible-connections.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#140c06",
+  "theme_color": "#211207",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
